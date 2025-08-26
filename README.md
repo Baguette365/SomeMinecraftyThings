@@ -3,7 +3,7 @@ A List of Mods, Plugins, resource packs, and more made by me
 
 # Everything Here
 
-## LikeQualityTweaks
+## LikeQualityTweaks (1.16)
 
 ### feature
 - more saturated grass in every biome for more aesthetic 
